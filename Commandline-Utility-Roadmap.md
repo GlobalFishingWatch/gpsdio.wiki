@@ -48,3 +48,5 @@ Additional notes
 ----------------
 
 Being able to extract attributes from the `info` command, ESPECIALLY the bbox, quick and efficiently is important.  The `fio/rio info --bounds` approach works really well.  A JSON parser written in C/C++ is mandatory.
+
+Make it easy to perform ETL options in parallel when possible.
