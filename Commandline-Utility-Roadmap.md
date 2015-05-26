@@ -19,6 +19,7 @@ Goal 1
 3. `cat` - Dump the contents of a GPSD file to stdout.  Can be combined with `etl` but everyone knows what `cat` means and does.
 4. `load` - Read data from stdin and dump the contents to a GPSD file.  Can be combined with `etl` but nicely compliments `cat` if that sticks around as its own command.
 5. `sort` - Sort data by time.
+6. `env` - Show environment information.  Drivers, I/O options, etc.
 
 Goal 2
 ------
