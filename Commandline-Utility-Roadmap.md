@@ -11,8 +11,8 @@ The goals of the `gpsdio` CLI:
 4. High level analytical and processing operations like despoofing and raster sampling.
 
 
-Category 1
-----------
+Goal 1
+------
 
 1. `etl` - The general purpose data translation and filtering command.
 2. `info` - Provide a report about the data contained within a file and its condition.  The intersection between `ogrinfo`, `lasinfo`, and `fio/rio info`.
@@ -20,8 +20,8 @@ Category 1
 4. `load` - Read data from stdin and dump the contents to a GPSD file.  Can be combined with `etl` but nicely compliments `cat` if that sticks around as its own command.
 5. `sort` - Sort data by time.
 
-Category 2
-----------
+Goal 2
+------
 
 1. `vector` - Export data to a vector file.  Include an optional line file to compliment points.
 2. `parse` - A `libais` plugin that at the very least allows users to decode NMEA to some other GPSDIO format.
@@ -30,15 +30,15 @@ Category 2
 5. `geohash` - Apply gridcodes or some other geohash to the data.
 
 
-Category 3
-----------
+Goal 3
+------
 
 1. `split` - Split a file by a criteria like day or MMSI.
 2. `read-nmea` - Direct access to NMEA via a `libais` driver.
 
 
-Category 4
-----------
+Goal 4
+------
 
 1. `despoof` - A despoofer that operates on a small chunk of data like one day's worth of data for one MMSI.
 2. `sample` - Maybe not the best CLI option but stream in points and sample against rasters or vectors.
