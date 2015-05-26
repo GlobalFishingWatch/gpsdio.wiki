@@ -14,34 +14,34 @@ The goals of the `gpsdio` CLI:
 Category 1
 ----------
 
-`etl` - The general purpose data translation and filtering command.
-`info` - Provide a report about the data contained within a file and its condition.  The intersection between `ogrinfo`, `lasinfo`, and `fio/rio info`.
-`cat` - Dump the contents of a GPSD file to stdout.  Can be combined with `etl` but everyone knows what `cat` means and does.
-`load` - Read data from stdin and dump the contents to a GPSD file.  Can be combined with `etl` but nicely compliments `cat` if that sticks around as its own command.
-`sort` - Sort data by time.
+1. `etl` - The general purpose data translation and filtering command.
+2. `info` - Provide a report about the data contained within a file and its condition.  The intersection between `ogrinfo`, `lasinfo`, and `fio/rio info`.
+3. `cat` - Dump the contents of a GPSD file to stdout.  Can be combined with `etl` but everyone knows what `cat` means and does.
+4. `load` - Read data from stdin and dump the contents to a GPSD file.  Can be combined with `etl` but nicely compliments `cat` if that sticks around as its own command.
+5. `sort` - Sort data by time.
 
 Category 2
 ----------
 
-`vector` - Export data to a vector file.  Include an optional line file to compliment points.
-`parse` - A `libais` plugin that at the very least allows users to decode NMEA to some other GPSDIO format.
-`rasterize` - Generate density rasters.
-`bq` - Extract data directly from `bigquery`.
-`geohash` - Apply gridcodes or some other geohash to the data.
+1. `vector` - Export data to a vector file.  Include an optional line file to compliment points.
+2. `parse` - A `libais` plugin that at the very least allows users to decode NMEA to some other GPSDIO format.
+3. `rasterize` - Generate density rasters.
+4. `bq` - Extract data directly from `bigquery`.
+5. `geohash` - Apply gridcodes or some other geohash to the data.
 
 
 Category 3
 ----------
 
-`split` - Split a file by a criteria like day or MMSI.
-`read-nmea` - Direct access to NMEA via a `libais` driver.
+1. `split` - Split a file by a criteria like day or MMSI.
+2. `read-nmea` - Direct access to NMEA via a `libais` driver.
 
 
 Category 4
 ----------
 
-`despoof` - A despoofer that operates on a small chunk of data like one day's worth of data for one MMSI.
-`sample` - Maybe not the best CLI option but stream in points and sample against rasters or vectors.
+1. `despoof` - A despoofer that operates on a small chunk of data like one day's worth of data for one MMSI.
+2. `sample` - Maybe not the best CLI option but stream in points and sample against rasters or vectors.
 
 
 Additional notes
